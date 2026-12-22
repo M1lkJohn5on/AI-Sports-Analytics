@@ -8,10 +8,12 @@ I developed these projects with the assistance of generative AI, using it to tra
 
 ## Projects
 
-| `MLB.py` | Analyzes MLB player props, including batting and pitching markets. |
-| `NBA.py` | Analyzes NBA player props, including points, rebounds, assists, combinations, and three-pointers. |
+| File | Description |
+|---|---|
+| `MLB.py` | Analyzes MLB batting and pitching player-prop markets. |
+| `NBA.py` | Analyzes NBA points, rebounds, assists, and three-point markets. |
 | `requirements.txt` | Lists the external Python dependency (`requests`). |
-| `.gitignore` | Excludes virtual environments, caches, and common local credential files from Git tracking. |
+| `.gitignore` | Excludes virtual environments, cache files, and local credentials. |
 
 ## How the scripts work
 
